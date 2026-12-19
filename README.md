@@ -10,6 +10,7 @@ installation requirements
 ## first step
 **Terminal 1**
 >cd \frontend-project
+>cd \frontend-project\delivar
 -->
 >npm run dev
 
@@ -20,5 +21,6 @@ installation requirements
 
 
 # Admin 
-username : root
-password : admin
+> username : root
+
+> password : 1234
