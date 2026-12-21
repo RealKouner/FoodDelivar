@@ -1,12 +1,6 @@
 # FoodDelivar
 ### POS for Restaurant
 
-installation requirements
->*Node.js*
-
->*git*
-
->*SQLite*
 ## first step
 **Terminal 1**
 >cd \frontend-project
